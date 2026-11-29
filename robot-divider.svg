@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#7dcfff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#bf91f3"/>
+      <stop offset="1" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="bot">
+      <!-- antenna -->
+      <line x1="0" y1="-30" x2="0" y2="-22" stroke="#c0caf5" stroke-width="2"/>
+      <circle cx="0" cy="-32" r="3" fill="#f7768e">
+        <animate attributeName="fill" values="#f7768e;#9ece6a;#7dcfff;#f7768e" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <!-- head -->
+      <rect x="-12" y="-22" width="24" height="16" rx="5" fill="#24283b" stroke="#7dcfff" stroke-width="2"/>
+      <!-- eyes -->
+      <rect x="-7" y="-17" width="4" height="5" rx="1" fill="#7dcfff">
+        <animate attributeName="height" values="5;5;1;5" keyTimes="0;0.85;0.9;1" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="3" y="-17" width="4" height="5" rx="1" fill="#7dcfff">
+        <animate attributeName="height" values="5;5;1;5" keyTimes="0;0.85;0.9;1" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <!-- body -->
+      <rect x="-10" y="-4" width="20" height="16" rx="4" fill="#24283b" stroke="#bf91f3" stroke-width="2"/>
+      <circle cx="0" cy="4" r="2.5" fill="#9ece6a">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1s" repeatCount="indefinite"/>
+      </circle>
+      <!-- arms -->
+      <line x1="-10" y1="0" x2="-16" y2="6" stroke="#c0caf5" stroke-width="2" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="-20 -10 0;20 -10 0;-20 -10 0" dur="0.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="10" y1="0" x2="16" y2="6" stroke="#c0caf5" stroke-width="2" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" values="20 10 0;-20 10 0;20 10 0" dur="0.8s" repeatCount="indefinite"/>
+      </line>
+      <!-- wheels -->
+      <circle cx="-5" cy="15" r="3" fill="#565f89"/>
+      <circle cx="5" cy="15" r="3" fill="#565f89"/>
+    </g>
+  </defs>
+
+  <!-- glowing line -->
+  <rect x="0" y="52" width="900" height="2" fill="url(#line)"/>
+
+  <!-- robot 1: rolls left to right -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-30 34;930 34" dur="9s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="0.4s" repeatCount="indefinite"/>
+      <use href="#bot"/>
+    </g>
+  </g>
+
+  <!-- robot 2: follows a bit behind -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-30 34;930 34" dur="9s" begin="-4.5s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 -2;0 0;0 -2" dur="0.4s" repeatCount="indefinite"/>
+      <use href="#bot"/>
+    </g>
+  </g>
+</svg>
