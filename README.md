@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=BF91F3&center=true&vCenter=true&width=640&lines=Building+intelligent+systems+with+AI;Computer+Vision+%7C+YOLOv8+%7C+DeepSORT;Python+%7C+Flask+%7C+SQL+%7C+C%2B%2B;Turning+ideas+into+real-world+software" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1200&color=BF91F3&center=true&vCenter=true&width=760&lines=Building+intelligent+systems+with+AI;Computer+Vision+%7C+YOLOv8+%7C+DeepSORT;Python+%7C+Flask+%7C+SQL+%7C+C%2B%2B;Turning+ideas+into+real-world+software" />
 </p>
 
 <p align="center">
@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/status.svg" height="32" />
+  <img src="./status.svg" height="32" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 ## About Me
@@ -48,7 +48,7 @@ I'm an **Artificial Intelligence undergraduate** based in Islamabad, Pakistan, f
   </tr>
 </table>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ SKILLS ═══════════════════════ -->
 ## Technical Skills
@@ -92,7 +92,7 @@ I'm an **Artificial Intelligence undergraduate** based in Islamabad, Pakistan, f
   </tr>
 </table>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 ## Featured Projects
@@ -131,7 +131,7 @@ I'm an **Artificial Intelligence undergraduate** based in Islamabad, Pakistan, f
   </tr>
 </table>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ STATS ═══════════════════════ -->
 ## GitHub Activity
@@ -149,7 +149,7 @@ I'm an **Artificial Intelligence undergraduate** based in Islamabad, Pakistan, f
   <img src="https://raw.githubusercontent.com/rajaanusmanan/rajaanusmanan/output/github-snake-dark.svg" width="95%" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
 ## Certifications
@@ -164,7 +164,7 @@ I'm an **Artificial Intelligence undergraduate** based in Islamabad, Pakistan, f
 
 <a href="https://www.linkedin.com/in/anus-manan-raja-036b182bb/details/certifications/"><img src="https://img.shields.io/badge/View%20all%20credentials-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7dcfff" /></a>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ CONTACT ═══════════════════════ -->
 ## Get in Touch
