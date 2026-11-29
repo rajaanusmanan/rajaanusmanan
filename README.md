@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/●%20status-open%20to%20AI%2FML%20internships-9ece6a?style=flat-square&labelColor=1a1b27" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center"><img src="./robot-divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 <h2 align="center">// about_me</h2>
@@ -78,7 +78,7 @@ I'm an **Artificial Intelligence undergraduate** from Islamabad who builds **rea
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center"><img src="./robot-divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
 <h2 align="center">// skills_and_tools</h2>
@@ -113,7 +113,7 @@ I'm an **Artificial Intelligence undergraduate** from Islamabad who builds **rea
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center"><img src="./robot-divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 <h2 align="center">// featured_projects</h2>
@@ -166,7 +166,7 @@ I'm an **Artificial Intelligence undergraduate** from Islamabad who builds **rea
   <a href="https://rajaanusmanan.github.io/#projects"><img src="https://img.shields.io/badge/See%20all%20projects%20on%20my%20portfolio-→-7dcfff?style=for-the-badge&labelColor=1a1b27" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center"><img src="./robot-divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ INTERESTS & GOALS ═══════════════════════ -->
 <h2 align="center">// interests_and_goals</h2>
@@ -192,7 +192,7 @@ I'm an **Artificial Intelligence undergraduate** from Islamabad who builds **rea
   </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center"><img src="./robot-divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ STATS ═══════════════════════ -->
 <h2 align="center">// github_activity</h2>
@@ -210,7 +210,7 @@ I'm an **Artificial Intelligence undergraduate** from Islamabad who builds **rea
   <img src="https://raw.githubusercontent.com/rajaanusmanan/rajaanusmanan/output/github-snake-dark.svg" width="95%" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<p align="center"><img src="./robot-divider.svg" width="100%" /></p>
 
 <!-- ═══════════════════════ CERTIFICATIONS ═══════════════════════ -->
 <h2 align="center">// certifications</h2>
